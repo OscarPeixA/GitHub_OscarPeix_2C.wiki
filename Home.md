@@ -18,3 +18,7 @@ En 2017 Duki comenzó a grabar sus primeras canciones de trap de manera profesio
 Es un lujazo ver a Duki en concierto. Los directos de Duki son de lo más potente y underground que te puedes encontrar en el panorama trap. El calor que desprende en vivo crea una atmósfera que te atrapa desde principio a fin.
 
 [Flow de oro](https://youtu.be/sGv1ag384ow)
+
+[Pagina Siguiente](Ysy A)
+
+
