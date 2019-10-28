@@ -6,3 +6,5 @@ Alejo Nahuel Acosta, mejor conocido en el mundo del espectáculo como Ysy A, es 
 El fuerte musical de Ysy A es la improvisación freestyle, factor que se nota desde su comienzo en la escena musical. No obstante, a lo largo de su evolución, su música ha tomado ciertos matices de hip hop y del trap principalmente. En las melodías de sus canciones se puede sentir la influencia de los ritmos de la música electrónica, reconociéndose por notas repetitivas y estimulantes a los sentidos. Además que las canciones del artista cuentan con unas letras que ha causado mucho revuelo a través de las redes debido a que presentan temas controversiales para la sociedad: como el uso de sustancias psicotrópicas, la denigración hacia el género femenino y su soez vocabulario. Sin embargo, en varias ocasiones, el cantante ha omitido las opiniones negativas continuando con su camino.
 
 Ysy A junto con Duki y Neo pistea crearon Modo Diablo y juntos han echo una gran carrera musical
+
+[Home](Duki)
