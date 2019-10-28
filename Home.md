@@ -19,6 +19,6 @@ Es un lujazo ver a Duki en concierto. Los directos de Duki son de lo más potent
 
 [Flow de oro](https://youtu.be/sGv1ag384ow)
 
-[Pagina Siguiente](Ysy A)
+[Pagina Siguiente](Ysy_A)
 
 
