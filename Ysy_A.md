@@ -7,4 +7,4 @@ El fuerte musical de Ysy A es la improvisación freestyle, factor que se nota de
 
 Ysy A junto con Duki y Neo pistea crearon Modo Diablo y juntos han echo una gran carrera musical
 
-[Home](Duki)
+[Duki](Home)
